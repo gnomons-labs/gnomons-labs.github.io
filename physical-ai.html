@@ -125,6 +125,11 @@ h2{
   line-height:1.32; color:var(--ink);
 }
 .card p{ font-size:14px; color:var(--ink-soft); margin:0; }
+.card .award-line{
+  font-family:'JetBrains Mono', monospace; font-size:12px; color:var(--ink-soft);
+  border-left:2px solid var(--brand); padding:1px 0 1px 10px;
+}
+.card .award-line strong{ color:var(--brand-darker); font-weight:600; }
 .card .why-line{
   font-size:13.5px; font-weight:600; color:var(--brand-darker);
   padding-top:11px; border-top:1px solid var(--line-soft); margin-top:auto;
@@ -488,6 +493,7 @@ h2{
         <span class="provision">Featured R&amp;D</span>
         <h3>Conversational hand gestures</h3>
         <p>Hand-gesture recognition and an 8-bit language model on one chip, scheduled under µT-Kernel 3.0.</p>
+        <div class="award-line"><strong>Encouragement Award</strong> &middot; TRON Programming Contest 2026</div>
         <div class="why-line">See how it works &rarr;</div>
       </a>
     </div>
